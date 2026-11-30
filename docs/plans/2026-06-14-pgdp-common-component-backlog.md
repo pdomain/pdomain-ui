@@ -341,7 +341,7 @@ Add `./stages/Projects` only when a second app imports it.
 
 **Move the design-reference bundle.** `docs/templates/design_handoff_pd_ui/` is the PGDP design input for this library.
 
-Docgraph ignores `docs/templates/`.
+Agentic Docs excludes `docs/templates/` from the index.
 
 A newer handoff path is cited by the gap analysis under `pdomain-prep-for-pgdp`.
 
