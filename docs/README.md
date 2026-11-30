@@ -77,5 +77,5 @@ the work that belongs in other repositories. The settings kit and
 - [Claude and workspace guidance](../CLAUDE.md)
 - [Codex context](../CODEX.md)
 - [Repository conventions](../CONVENTIONS.md)
-- [Docgraph governance](../DOCGRAPH.md)
+- [Agentic Docs governance](../AGENTIC-DOCS.md)
 - [Changelog](../CHANGELOG.md)

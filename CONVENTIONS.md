@@ -8,7 +8,7 @@ verified_against:
   - "justfile"
   - "pyproject.toml"
   - "eslint.config.js"
-  - "DOCGRAPH.md"
+  - "AGENTIC-DOCS.md"
 ---
 
 # pdomain-ui conventions
@@ -114,7 +114,7 @@ fast (<200 ms warm) and always selects the project venv.
 
 **The rule.** A design spec file produced by `/spec-from-issue` lives at
 `docs/specs/<date>-<topic>-design.md` while the milestone's chore issues are open.
-When implementation lands, follow [DOCGRAPH.md](DOCGRAPH.md) and the
+When implementation lands, follow [AGENTIC-DOCS.md](AGENTIC-DOCS.md) and the
 doc-retirer workflow. Verify implementation evidence and adversarial review;
 promote present-tense behavior to architecture; extract residual intent;
 repair inbound links; record a tombstone; and delete the old spec by default.
