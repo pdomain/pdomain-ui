@@ -29,7 +29,7 @@ For current design records, constraints, and documentation workflow, see [the do
 - `CLAUDE.md` — compatibility symlink to `AGENTS.md`.
 - [Codex context](CODEX.md)
 - [Repository conventions](CONVENTIONS.md)
-- [Agentic Docs governance](AGENTIC-DOCS.md)
+- [Agent Practice Docs governance](AGENT-PRACTICE-DOCS.md)
 - [Documentation index](docs/README.md)
 - [Changelog](CHANGELOG.md) — release notes are incomplete between 0.9.0 and 0.13.0
 - [Consumer bootstrap draft](docs/usage/consumer-bootstrap.md)

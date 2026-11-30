@@ -58,4 +58,4 @@ __pycache__/
 .venv/
 .ruff_cache/
 /.docgraph/
-/.agentic-docs/
+/.agent-practice-docs/

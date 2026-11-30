@@ -56,7 +56,7 @@ slot-primitive behavior was copied into the architecture docs on 2026-11-12.
 - The historical security review is stale; verify each finding against current
   code before acting on it.
 - Missing-section and orphan findings remain advisory during conformance
-  migration and are tracked by `agentic-docs check`.
+  migration and are tracked by `agent-practice-docs check`.
 - LabelerCanvas exposes a mutation-shaped API without mutation behavior.
   Live-theme repaint behavior for mounted Konva canvases needs an owner decision.
 - Consumer-level migration to ArtifactViewer and the utility dock is not proven

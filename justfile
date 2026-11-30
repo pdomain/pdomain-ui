@@ -224,7 +224,7 @@ ci:
     set -euo pipefail
     if [[ -n "${AI:-}" ]]; then exec just --quiet _ai ci; fi
     just --quiet install lint-check format-check typecheck py-static-check test-unit build test-package codegen-check theme-check knip
-    agentic-docs check --strict
+    agent-practice-docs check --strict
 
 ci-slow:
     #!/usr/bin/env bash

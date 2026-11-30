@@ -10,7 +10,7 @@ verified_against:
   - ".pre-commit-config.yaml"
   - "eslint.config.js"
   - "CONVENTIONS.md"
-  - "AGENTIC-DOCS.md"
+  - "AGENT-PRACTICE-DOCS.md"
 ---
 
 <!-- >>> shared-devtools:writing-docs (managed; overwritten on reinstall) -->
@@ -34,14 +34,14 @@ This is the drafting default, not a separate step. It does not apply inside code
 - **Kind:** process
 - **Status:** active
 - **Read when:** starting agent work in this repository.
-- **Search terms:** agent guidance, workflow, conventions, agentic-docs.
+- **Search terms:** agent guidance, workflow, conventions, agent-practice-docs.
 
 Read these repository rules before working:
 
 - `AGENTS.md` is the canonical agent context. `CLAUDE.md` is a compatibility
   symlink to this file.
 - [CONVENTIONS.md](CONVENTIONS.md) defines repository-wide coding and documentation conventions.
-- [AGENTIC-DOCS.md](AGENTIC-DOCS.md) defines documentation retrieval, lifecycle, context, and write safety.
+- [AGENT-PRACTICE-DOCS.md](AGENT-PRACTICE-DOCS.md) defines documentation retrieval, lifecycle, context, and write safety.
 
 These files are authoritative for their respective scopes.
 
@@ -81,12 +81,12 @@ Docs: [`docs/README.md`](docs/README.md)
 | `just codegen` | fetch pinned wheels → emit JSON Schema → generate TS types |
 | `just codegen-check` | runs codegen and fails if output differs |
 | `just update-pdomain-deps` | bump codegen pins to the registry's latest wheels, run codegen, and stage the diff |
-| `AI=1 just ci` | install + lint/format/type/Python checks + unit tests + build + package tests + codegen + theme + knip + strict agentic-docs |
+| `AI=1 just ci` | install + lint/format/type/Python checks + unit tests + build + package tests + codegen + theme + knip + strict agent-practice-docs |
 
 `just ci` is the default gate. It runs `install`, `lint-check`,
 `format-check`, `typecheck`, `py-static-check`, `test-unit`, `build`,
 `test-package`, `codegen-check`, `theme-check`, `knip`, and
-`agentic-docs check --strict`, in that order.
+`agent-practice-docs check --strict`, in that order.
 
 Prefix any public recipe with `AI=1` to capture its full output in
 `.ci-ai.log`. Success prints one pass line; failure prints the result and
